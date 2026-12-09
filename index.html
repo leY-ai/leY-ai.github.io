@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio d'Yvan Knoepfler — Étudiant en BUT2 GEII, parcours Électronique et Systèmes Embarqués (ESE) à l'IUT Sénart-Fontainebleau (UPEC). SAÉ, électronique, C/Arduino, PIC18F4550, API WAGO.">
+  <title>Yvan Knoepfler — Portfolio BUT2 GEII · Parcours ESE</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ====================== NAVIGATION ====================== -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Navigation principale">
+        <a href="#accueil" class="brand">
+          <span class="brand-mark">YK</span>
+          <span>Yvan Knoepfler</span>
+          <span class="brand-sub">BUT2 GEII · ESE</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#accueil" class="active">Accueil</a></li>
+          <li><a href="#sae">SAÉ &amp; Projets</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <a class="btn btn-primary btn-sm" href="assets/CV_Yvan_Knoepfler_BUT2_GEII_ESE.pdf" download="CV_Yvan_Knoepfler_BUT2_GEII_ESE.pdf">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            CV PDF
+          </a>
+          <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================== HERO ====================== -->
+    <section id="accueil" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="status-badge">
+              <span class="status-dot"></span>
+              Recherche de stage / alternance · Systèmes Embarqués (77 / 91)
+            </div>
+
+            <h1>
+              Concevoir du <span class="gradient-text">circuit</span> jusqu'au <span class="gradient-text">firmware</span>.
+            </h1>
+
+            <p class="hero-role">
+              <span>BUT2 GEII</span> · <span>Parcours ESE (Électronique &amp; Systèmes Embarqués)</span> · <span>IUT Sénart-Fontainebleau (UPEC)</span>
+            </p>
+
+            <p class="hero-desc">
+              Bonjour, je suis <strong>Yvan Knoepfler</strong>. Passionné par les systèmes embarqués, la programmation bas niveau (<strong>C / Arduino / PIC / STM32</strong>) et l'électronique, je conçois, soude, programme et valide des systèmes matériels complets à l'oscilloscope.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#sae">
+                Voir mes SAÉ &amp; photos
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                  <polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+              <a class="btn" href="assets/CV_Yvan_Knoepfler_BUT2_GEII_ESE.pdf" download="CV_Yvan_Knoepfler_BUT2_GEII_ESE.pdf">
+                Télécharger mon CV
+              </a>
+              <a class="btn" href="#contact">
+                Me contacter
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="portrait-frame">
+              <div class="portrait-inner">
+                <img src="assets/photo-yvan.png" alt="Portrait professionnel d'Yvan Knoepfler, étudiant en BUT2 GEII parcours ESE">
+              </div>
+              <div class="portrait-chip">
+                <svg class="portrait-chip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="16" rx="2"/>
+                  <rect x="9" y="9" width="6" height="6"/>
+                  <line x1="9" y1="1" x2="9" y2="4"/>
+                  <line x1="15" y1="1" x2="15" y2="4"/>
+                  <line x1="9" y1="20" x2="9" y2="23"/>
+                  <line x1="15" y1="20" x2="15" y2="23"/>
+                  <line x1="20" y1="9" x2="23" y2="9"/>
+                  <line x1="20" y1="14" x2="23" y2="14"/>
+                  <line x1="1" y1="9" x2="4" y2="9"/>
+                  <line x1="1" y1="14" x2="4" y2="14"/>
+                </svg>
+                <span>Parcours ESE · UPEC Lieusaint</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Telemetry Strip -->
+        <div class="telemetry-bar reveal">
+          <div class="telemetry-item">
+            <div class="telemetry-value">6 Réalisations</div>
+            <div class="telemetry-label">SAÉ 1.2 · 2.1 · 2.2 · TP ESE &amp; Projets</div>
+          </div>
+          <div class="telemetry-item">
+            <div class="telemetry-value">C · Python · PIC</div>
+            <div class="telemetry-label">Arduino · STM32 · MikroC · CodeSys</div>
+          </div>
+          <div class="telemetry-item">
+            <div class="telemetry-value">Anglais B2</div>
+            <div class="telemetry-label">Certification Cambridge · Chinois A1</div>
+          </div>
+          <div class="telemetry-item">
+            <div class="telemetry-value">Permis B + Véhicule</div>
+            <div class="telemetry-label">Mobilité Seine-et-Marne (77) &amp; Essonne (91)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== SAÉ & PROJETS ====================== -->
+    <section id="sae" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Réalisations concrètes</span>
+            <h2 class="section-title">Mes SAÉ &amp; Projets GEII</h2>
+            <p class="section-subtitle">
+              Chaque fiche rassemble mes photos réelles en salle de TP, mes relevés d'oscilloscope Keysight, vidéos de fonctionnement et extraits de code. Cliquez sur une carte pour ouvrir la fiche technique complète.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrer les projets par domaine">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Tous (6)</button>
+          <button class="filter-btn" data-filter="sae" role="tab" aria-selected="false">SAÉ BUT GEII (3)</button>
+          <button class="filter-btn" data-filter="embarque" role="tab" aria-selected="false">Systèmes Embarqués</button>
+          <button class="filter-btn" data-filter="electronique" role="tab" aria-selected="false">Électronique</button>
+          <button class="filter-btn" data-filter="automatisme" role="tab" aria-selected="false">Automatisme</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Généré dynamiquement par app.js à partir de data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== COMPÉTENCES ====================== -->
+    <section id="competences" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Référentiel BUT2 GEII · ESE</span>
+            <h2 class="section-title">Compétences techniques &amp; humaines</h2>
+            <p class="section-subtitle">
+              De l'analyse analogique et la soudure de cartes jusqu'à la programmation de microcontrôleurs et d'automates industriels.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Systèmes embarqués -->
+          <article class="card reveal">
+            <div class="card-head">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="16" rx="2"/>
+                  <rect x="9" y="9" width="6" height="6"/>
+                  <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Systèmes embarqués &amp; Microcontrôleurs</h3>
+                <span>Cœur du parcours ESE</span>
+              </div>
+            </div>
+            <div class="skill-meters">
+              <div>
+                <div class="skill-row-top"><span>C / Arduino (PWM, ADC, capteurs)</span><span>Avancé</span></div>
+                <div class="skill-track"><div class="skill-fill" style="width: 82%"></div></div>
+              </div>
+              <div>
+                <div class="skill-row-top"><span>PIC18F4550 (MikroC, Timers, IRQ) &amp; STM32</span><span>Intermédiaire +</span></div>
+                <div class="skill-track"><div class="skill-fill" style="width: 72%"></div></div>
+              </div>
+            </div>
+            <ul class="check-list">
+              <li>Interfaçage matériel : afficheurs LCD 16×2, 7 segments multiplexés, moteurs CC, capteurs analogiques et numériques</li>
+              <li>Protocoles &amp; bus : liaison série UART (pyserial), 1-Wire (DS18S20), notions I2C</li>
+              <li>Simulation complète et débogage sur Proteus ISIS / ARES</li>
+            </ul>
+          </article>
+
+          <!-- Électronique & Instrumentation -->
+          <article class="card reveal">
+            <div class="card-head">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Électronique &amp; Instrumentation</h3>
+                <span>Conception · Mesure · Validation</span>
+              </div>
+            </div>
+            <div class="skill-meters">
+              <div>
+                <div class="skill-row-top"><span>Oscilloscope numérique Keysight, Multimètre, GBF</span><span>Maîtrisé</span></div>
+                <div class="skill-track"><div class="skill-fill" style="width: 86%"></div></div>
+              </div>
+              <div>
+                <div class="skill-row-top"><span>Conception de cartes (routage, soudure, câblage)</span><span>Intermédiaire +</span></div>
+                <div class="skill-track"><div class="skill-fill" style="width: 76%"></div></div>
+              </div>
+            </div>
+            <ul class="check-list">
+              <li>Analyse de circuits analogiques : lois d'Ohm/Kirchhoff, Millman, Thévenin/Norton, filtres actifs &amp; passifs (Bode, Butterworth)</li>
+              <li>Électronique de puissance : gradateur par angle de phase, redressement et commande moteur</li>
+              <li>Optoélectronique &amp; physique des semi-conducteurs (photodiodes, jonctions P-N)</li>
+            </ul>
+          </article>
+
+          <!-- Programmation & Logiciels -->
+          <article class="card reveal">
+            <div class="card-head">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Programmation &amp; Logiciels</h3>
+                <span>Bas niveau · IHM · CAO</span>
+              </div>
+            </div>
+            <div class="skill-meters">
+              <div>
+                <div class="skill-row-top"><span>Langage C / C++ embarqué</span><span>Intermédiaire +</span></div>
+                <div class="skill-track"><div class="skill-fill" style="width: 78%"></div></div>
+              </div>
+              <div>
+                <div class="skill-row-top"><span>Python (scripts, IHM tkinter &amp; pyserial)</span><span>Intermédiaire</span></div>
+                <div class="skill-track"><div class="skill-fill" style="width: 72%"></div></div>
+              </div>
+            </div>
+            <div class="tag-list" style="margin-bottom: 0;">
+              <span class="tag">Proteus</span>
+              <span class="tag">MikroC PRO</span>
+              <span class="tag">Arduino IDE</span>
+              <span class="tag">CodeSys</span>
+              <span class="tag">Zeliosoft</span>
+              <span class="tag">IO_Check3</span>
+              <span class="tag">Python / Tkinter</span>
+              <span class="tag">Code::Blocks</span>
+            </div>
+          </article>
+
+          <!-- Automatisme & Contrôle-Commande -->
+          <article class="card reveal">
+            <div class="card-head">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="3"/>
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.66 0-1.25.4-1.51 1z"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Automatisme &amp; Contrôle-Commande</h3>
+                <span>API · Réseau · Actionneurs</span>
+              </div>
+            </div>
+            <ul class="check-list">
+              <li>Programmation d'automates industriels (API WAGO) en langages CFC, Structured Text (ST), Ladder et FBD</li>
+              <li>Création d'Interfaces Homme-Machine (IHM) et configuration réseau IP des contrôleurs</li>
+              <li>Logique combinatoire, séquentielle (Grafcet) et systèmes pneumatiques (Festo MPS)</li>
+              <li>Régulation et asservissements (systèmes d'ordre 1 &amp; 2, stabilité, synthèse de correcteurs)</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Soft skills -->
+        <div class="soft-grid reveal">
+          <div class="soft-card">
+            <h4>Curieux &amp; rigoureux</h4>
+            <p>J'aime comprendre chaque système au plus près du matériel, du composant jusqu'au registre.</p>
+          </div>
+          <div class="soft-card">
+            <h4>Travail en équipe</h4>
+            <p>Habitué aux SAÉ en binôme et en groupe de 4 : partage des tâches, intégration et soutenances.</p>
+          </div>
+          <div class="soft-card">
+            <h4>Autonome</h4>
+            <p>Lecture de datasheets, débogage matériel/logiciel et prototypage rapide en autonomie.</p>
+          </div>
+          <div class="soft-card">
+            <h4>Persévérant</h4>
+            <p>Discipline développée par le conservatoire de guitare (Cycle 2) et le tennis de table en club.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== PARCOURS & PROFIL ====================== -->
+    <section id="parcours" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Profil &amp; Formation</span>
+            <h2 class="section-title">Mon parcours académique</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="card reveal">
+            <div class="card-head">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Diplômes &amp; Formations</h3>
+                <span>Cursus scientifique &amp; technologique</span>
+              </div>
+            </div>
+
+            <ul class="timeline">
+              <li>
+                <span class="timeline-date">Sept. 2025 — Juin 2028 (En cours · 2ème année)</span>
+                <h3>BUT Génie Électrique et Informatique Industrielle (GEII)</h3>
+                <p>
+                  <strong>Parcours ESE — Électronique et Systèmes Embarqués</strong><br>
+                  IUT Sénart-Fontainebleau — Université Paris-Est Créteil (UPEC), site de Lieusaint (77).
+                </p>
+              </li>
+              <li>
+                <span class="timeline-date">Obtenu en juin 2025</span>
+                <h3>Baccalauréat Général</h3>
+                <p>
+                  Spécialités : <strong>Mathématiques</strong> &amp; <strong>Numérique et Sciences Informatiques (NSI)</strong>.<br>
+                  Options : Mathématiques Expertes · Section Européenne Anglais.
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-stack">
+            <article class="card reveal">
+              <div class="card-head" style="margin-bottom: 12px;">
+                <div class="card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="2" y1="12" x2="22" y2="12"/>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Langues</h3>
+                  <span>Ouverture technique internationale</span>
+                </div>
+              </div>
+              <ul class="check-list">
+                <li><strong>Anglais — Niveau B2</strong> (Certification Cambridge, option Anglais Euro)</li>
+                <li><strong>Chinois — Niveau A1</strong></li>
+              </ul>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-head" style="margin-bottom: 12px;">
+                <div class="card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 18V5l12-2v13"/>
+                    <circle cx="6" cy="18" r="3"/>
+                    <circle cx="18" cy="16" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Centres d'intérêt &amp; Mobilité</h3>
+                  <span>Équilibre &amp; disponibilité</span>
+                </div>
+              </div>
+              <ul class="check-list">
+                <li><strong>Guitare en conservatoire (Cycle 2)</strong> et solfège</li>
+                <li><strong>Tennis de table en club</strong></li>
+                <li><strong>Permis B &amp; véhicule personnel</strong> — mobilité 77 (Seine-et-Marne) &amp; 91 (Essonne)</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== CONTACT ====================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Échanger</span>
+            <h2 class="section-title">Restons en contact</h2>
+            <p class="section-subtitle">
+              Une opportunité de stage ou d'alternance en électronique / systèmes embarqués ? Contactez-moi directement.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <article class="card contact-card reveal">
+            <div>
+              <div class="card-head" style="margin-bottom: 10px;">
+                <div class="card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div><h3>E-mail</h3></div>
+              </div>
+              <p class="contact-value">yvan.knoepfler@gmail.com</p>
+            </div>
+            <div class="contact-actions">
+              <a class="btn btn-sm btn-primary" href="mailto:yvan.knoepfler@gmail.com">Écrire</a>
+              <button class="btn btn-sm" id="copyEmailBtn" type="button">Copier</button>
+            </div>
+          </article>
+
+          <article class="card contact-card reveal">
+            <div>
+              <div class="card-head" style="margin-bottom: 10px;">
+                <div class="card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div><h3>Téléphone</h3></div>
+              </div>
+              <p class="contact-value">07 66 17 43 32</p>
+            </div>
+            <div class="contact-actions">
+              <a class="btn btn-sm" href="tel:+33766174332">Appeler</a>
+            </div>
+          </article>
+
+          <article class="card contact-card reveal">
+            <div>
+              <div class="card-head" style="margin-bottom: 10px;">
+                <div class="card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/>
+                    <rect x="2" y="9" width="4" height="12"/>
+                    <circle cx="4" cy="4" r="2"/>
+                  </svg>
+                </div>
+                <div><h3>LinkedIn</h3></div>
+              </div>
+              <p class="contact-value">/in/yvan-knoepfler</p>
+            </div>
+            <div class="contact-actions">
+              <a class="btn btn-sm" href="https://www.linkedin.com/in/yvan-knoepfler-b0152b3a4" target="_blank" rel="noopener noreferrer">Voir le profil</a>
+            </div>
+          </article>
+
+          <article class="card contact-card reveal">
+            <div>
+              <div class="card-head" style="margin-bottom: 10px;">
+                <div class="card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="16" y1="13" x2="8" y2="13"/>
+                    <line x1="16" y1="17" x2="8" y2="17"/>
+                  </svg>
+                </div>
+                <div><h3>CV Complet</h3></div>
+              </div>
+              <p class="contact-value">Format PDF · Mis à jour</p>
+            </div>
+            <div class="contact-actions">
+              <a class="btn btn-sm btn-primary" href="assets/CV_Yvan_Knoepfler_BUT2_GEII_ESE.pdf" download="CV_Yvan_Knoepfler_BUT2_GEII_ESE.pdf">Télécharger</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="cta-banner reveal">
+          <div>
+            <h3>À la recherche d'un stage concret en Systèmes Embarqués</h3>
+            <p>
+              Étudiant en 2ème année de BUT GEII (parcours ESE), je souhaite mettre mes compétences en C/Arduino, PIC/STM32, conception de cartes et mesure électronique au service de vos projets en Seine-et-Marne (77), Essonne (91) et Île-de-France.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="mailto:yvan.knoepfler@gmail.com?subject=Opportunit%C3%A9%20Stage%20BUT2%20GEII%20ESE">
+            Proposer un entretien
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Yvan Knoepfler — Portfolio BUT2 GEII · Parcours ESE (IUT Sénart-Fontainebleau — UPEC)</p>
+      <div class="footer-links">
+        <a href="#sae">SAÉ &amp; Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================== PROJECT MODAL ====================== -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="sae-pill" id="modalBadge">SAÉ</span>
+          <h3 id="modalTitle" style="font-family: var(--font-display); font-size: 1.45rem; margin-top: 8px;"></h3>
+          <p id="modalSubtitle" style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted); margin-top: 4px;"></p>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="Fermer la fiche projet">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-content" id="modalBody">
+        <!-- Rempli dynamiquement par app.js -->
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
